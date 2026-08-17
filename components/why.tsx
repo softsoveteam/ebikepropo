@@ -14,7 +14,7 @@ export function WhySoftsove() {
       <Reveal>
         <SectionLabel>Why Softsove Private Limited</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Building the future with AI — and shipping this in 30 days.
+          Custom software that sales and office will actually open every morning.
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
           From innovation to implementation, we drive the future of AI solutions. Softsove is an

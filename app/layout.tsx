@@ -9,9 +9,9 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "EV Car Service Platform | Softsove Private Limited",
+  title: "Custom CRM for Industries | Softsove Private Limited",
   description:
-    "Softsove Private Limited proposal for the EV Car Service App — Next.js, Flutter, Python + Go APIs. One-month launch. ₹1,49,000 + GST.",
+    "Softsove custom CRM proposal for Vatsal — lead, customer, project, and invoice modules on one platform for sales and office teams. Estimated cost ₹1,50,000 + GST, not a final quote.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

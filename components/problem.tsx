@@ -1,26 +1,26 @@
-import { ClockIcon, EyeOffIcon, GridOffIcon, PinIcon } from "./icons";
+import { ClockIcon, EyeOffIcon, GridOffIcon, ChatIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const pains = [
   {
-    icon: ClockIcon,
-    title: "Long wait times",
-    copy: "Owners sit idle while workshops juggle ICE and EV jobs with no priority lane.",
-  },
-  {
-    icon: PinIcon,
-    title: "Limited service centers",
-    copy: "Authorized EV bays are sparse. Breakdowns on a trip become a search problem.",
+    icon: ChatIcon,
+    title: "Leads live in chats",
+    copy: "WhatsApp, Excel, and memory. The next follow-up depends on who remembered.",
   },
   {
     icon: EyeOffIcon,
-    title: "No transparency",
-    copy: "Parts pricing, job status, and ETA stay opaque. Trust erodes after the first visit.",
+    title: "Two teams, two truths",
+    copy: "Sales closes a deal. Office cannot see the history, files, or what was promised.",
+  },
+  {
+    icon: ClockIcon,
+    title: "Slow handover",
+    copy: "Projects and invoices start late because the customer record is still a thread.",
   },
   {
     icon: GridOffIcon,
-    title: "No centralized platform",
-    copy: "Garages, parts, roadside help, and payments live in different chats and calls.",
+    title: "No single platform",
+    copy: "Off-the-shelf CRMs force your industry into their boxes — or you keep patching tools.",
   },
 ];
 
@@ -30,12 +30,12 @@ export function Problem() {
       <Reveal>
         <SectionLabel>The problem we are trying to solve</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          India is going electric.{" "}
-          <span className="text-lilac">After-sales is not keeping up.</span>
+          Growth is not the gap.{" "}
+          <span className="text-lilac">The operating system is.</span>
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          Global brands are entering India and Tata leads the passenger EV market. The real gap is
-          not adoption — it is the after-sales experience.
+          Most industries already have demand. What they lack is one system where sales captures
+          work and office delivers it — without losing the customer in between.
         </p>
       </Reveal>
 
@@ -55,11 +55,11 @@ export function Problem() {
 
       <Reveal className="mt-8 overflow-hidden rounded-3xl border border-white/8 bg-gradient-to-r from-violet/20 to-transparent p-6 sm:p-8">
         <p className="text-lg font-semibold text-white sm:text-xl">
-          The real problem is not EV adoption. It is the{" "}
-          <span className="text-lilac">after-sales experience.</span>
+          The real problem is not “we need software.” It is that{" "}
+          <span className="text-lilac">sales and office are not on the same platform.</span>
         </p>
         <p className="mt-2 text-sm text-white/55">
-          EV owners deserve faster help, nearby experts, and a single place to book, pay, and rate.
+          Softsove custom CRM is built for your industry — not a generic pipeline you have to fight.
         </p>
       </Reveal>
     </Section>

@@ -1,35 +1,71 @@
 import {
-  BatteryIcon,
-  CalendarIcon,
-  GarageIcon,
+  BellIcon,
+  FolderIcon,
+  FunnelIcon,
+  InvoiceIcon,
   LockIcon,
-  PinIcon,
-  SirenIcon,
   StarIcon,
-  TruckIcon,
+  TargetIcon,
+  UsersIcon,
   WalletIcon,
 } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const features = [
-  { icon: LockIcon, title: "Firebase OTP login", copy: "Secure customer and garage profiles with Google Firebase OTP." },
-  { icon: BatteryIcon, title: "Battery replacement", copy: "Request EV battery check, swap, or replacement from nearby partners." },
-  { icon: PinIcon, title: "Live location sharing", copy: "Google Maps API for realtime pins, ETA, and nearest expert matching." },
-  { icon: CalendarIcon, title: "Service booking", copy: "General service, pickup slots, and doorstep jobs with calendar control." },
-  { icon: WalletIcon, title: "Online payment", copy: "Wallet and checkout for parts, labour, and emergency jobs." },
-  { icon: StarIcon, title: "Rating & feedback", copy: "Close the loop after every job so quality stays visible." },
-  { icon: SirenIcon, title: "Emergency SOS", copy: "One-tap roadside help with Python socket push to the nearest bay." },
-  { icon: TruckIcon, title: "Pickup & drop", copy: "Vehicle collection and return without the owner leaving home." },
-  { icon: GarageIcon, title: "Garage partner earnings", copy: "Give workers and SME owners a channel to connect, earn, and grow." },
+  {
+    icon: FunnelIcon,
+    title: "Lead module",
+    copy: "Capture, assign, follow up, and score every enquiry. Pipeline stages you can click.",
+  },
+  {
+    icon: UsersIcon,
+    title: "Customer module",
+    copy: "One account after the win — contacts, history, files, and the promise sales made.",
+  },
+  {
+    icon: FolderIcon,
+    title: "Project module — if needed",
+    copy: "Jobs, sites, retainers, or implementations. Office updates status; sales still sees it.",
+  },
+  {
+    icon: InvoiceIcon,
+    title: "Invoice module — if needed",
+    copy: "Raise, send, and mark paid from the customer record. No parallel billing sheet.",
+  },
+  {
+    icon: TargetIcon,
+    title: "Roles for sales & office",
+    copy: "Each team sees the screens they need. Owners see the full board.",
+  },
+  {
+    icon: BellIcon,
+    title: "Reminders & activity",
+    copy: "Follow-ups, overdue invoices, and handover tasks land on the right desk.",
+  },
+  {
+    icon: WalletIcon,
+    title: "Reports that owners use",
+    copy: "Pipeline value, conversion, collections, and workload — live, not month-end Excel.",
+  },
+  {
+    icon: LockIcon,
+    title: "Secure access",
+    copy: "Login, permissions, and an audit trail so customer data stays inside the company.",
+  },
+  {
+    icon: StarIcon,
+    title: "Industry-shaped fields",
+    copy: "Custom fields, statuses, and workflows for how your trade actually runs.",
+  },
 ];
 
 export function Features() {
   return (
-    <Section>
+    <Section id="modules">
       <Reveal>
-        <SectionLabel>Product features</SectionLabel>
+        <SectionLabel>Product modules</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Everything an EV owner needs to keep moving.
+          Core CRM plus the modules your industry actually needs.
         </h2>
       </Reveal>
       <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

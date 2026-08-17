@@ -3,8 +3,8 @@ import { Reveal, Section } from "./ui";
 const stats = [
   { value: "20+", label: "Team members" },
   { value: "1000+", label: "Project deliveries" },
-  { value: "1 month", label: "Launch timeline" },
-  { value: "₹1,49,000", label: "+ GST investment" },
+  { value: "1 month", label: "Starter launch" },
+  { value: "₹1,50,000", label: "+ GST estimated" },
 ];
 
 export function TrustStrip() {

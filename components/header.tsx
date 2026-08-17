@@ -16,7 +16,8 @@ import {
 const links = [
   { href: "#problem", label: "Problem" },
   { href: "#solution", label: "Solution" },
-  { href: "#stack", label: "Stack" },
+  { href: "#modules", label: "Modules" },
+  { href: "#demo", label: "Live CRM" },
   { href: "#timeline", label: "Timeline" },
   { href: "#investment", label: "Investment" },
   { href: "#why-us", label: "Why Us" },

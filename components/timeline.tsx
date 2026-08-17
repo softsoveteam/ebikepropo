@@ -5,39 +5,39 @@ const weeks = [
     week: "Week 1",
     title: "Discovery & UI/UX",
     items: [
-      "Workshops with the SSIP team",
-      "Information architecture",
-      "High-fidelity screens for web, admin, Flutter",
-      "API contract draft",
+      "Workshops with sales and office",
+      "Industry fields and statuses",
+      "Clickable CRM screens",
+      "Role and permission map",
     ],
   },
   {
     week: "Week 2",
-    title: "Next.js + APIs",
+    title: "Lead + customer core",
     items: [
-      "User website booking flows",
-      "Admin job board and garage CRM",
-      "Python 3.13 + Go service skeleton",
-      "Auth and role model",
+      "Lead capture and pipeline",
+      "Customer records and handover",
+      "Auth, roles, activity log",
+      "API skeleton",
     ],
   },
   {
     week: "Week 3",
-    title: "Apps & realtime",
+    title: "Modules & realtime",
     items: [
-      "Flutter customer + partner apps",
-      "Firebase OTP",
-      "Google Maps live location",
-      "Python socket push notifications",
+      "Project module if required",
+      "Invoice module if required",
+      "Live dashboard and reminders",
+      "Reports for owners",
     ],
   },
   {
     week: "Week 4",
-    title: "SEO, QA, launch",
+    title: "QA, training, launch",
     items: [
-      "On-page and technical SEO",
-      "Off-page + backlink kickoff",
-      "QA across web, admin, apps",
+      "Data import from Excel",
+      "Team training for both desks",
+      "QA across roles",
       "Production launch",
     ],
   },
@@ -47,13 +47,13 @@ export function Timeline() {
   return (
     <Section id="timeline">
       <Reveal>
-        <SectionLabel>One-month launch plan</SectionLabel>
+        <SectionLabel>Launch plan</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Four weeks. From brief to live.
+          Four weeks to a live CRM — then we grow the modules with you.
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          The student deck planned 5–6 months. Softsove compresses delivery to 30 days with a
-          20+ person squad and a locked scope.
+          Starter scope lands in 30 days. Extra industry workflows can follow without ripping out
+          the core.
         </p>
       </Reveal>
 

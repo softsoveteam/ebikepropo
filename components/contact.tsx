@@ -18,7 +18,7 @@ export function Contact() {
       `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\n\n${message}`,
     );
     window.location.href = `mailto:care@softsove.com?subject=${encodeURIComponent(
-      "EV Car Service Proposal — Let's Connect",
+      "Custom CRM Proposal — Let's Connect",
     )}&body=${body}`;
     setSent(true);
   }
@@ -29,11 +29,11 @@ export function Contact() {
         <Reveal>
           <SectionLabel>Let&apos;s connect</SectionLabel>
           <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-            Elevate this SSIP idea through creative excellence.
+            Put your industry on one platform.
           </h2>
           <p className="mt-4 text-[15px] leading-7 text-white/60">
-            Ready to launch the EV Car Service platform in one month? Write to us and we will
-            turn the brief into a live product.
+            Ready to streamline sales and office with a Softsove custom CRM? Write to us and we
+            will shape the modules around your business.
           </p>
           <div className="mt-8 space-y-3 text-sm text-white/70">
             <a href="mailto:care@softsove.com" className="flex items-center gap-2 hover:text-white">
@@ -84,7 +84,7 @@ export function Contact() {
                   name="message"
                   rows={4}
                   className="mt-2 w-full resize-none rounded-xl border border-white/10 bg-black/40 px-4 py-3 text-white outline-none focus:border-lilac"
-                  defaultValue="I would like to proceed with the EV Car Service App proposal."
+                  defaultValue="I would like to proceed with the Softsove custom CRM proposal."
                 />
               </label>
             </div>

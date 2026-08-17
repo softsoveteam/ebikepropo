@@ -435,3 +435,88 @@ export function IdIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function SearchIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <circle cx="10.4" cy="10.4" r="5.6" />
+      <path d="m14.6 14.6 5 5" />
+    </svg>
+  );
+}
+
+export function BellIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M6.4 16.4h11.2M8 16.4V10.6a4 4 0 0 1 8 0v5.8" />
+      <path d="M10.4 16.4a1.6 1.6 0 0 0 3.2 0" />
+    </svg>
+  );
+}
+
+export function PlusIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M12 6v12M6 12h12" />
+    </svg>
+  );
+}
+
+export function FunnelIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M4.4 5.2h15.2l-5.6 7.2v5.2L10 19.2v-6.8L4.4 5.2Z" />
+    </svg>
+  );
+}
+
+export function FolderIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M3.6 7.2h6.2l1.8 2H20.4v9.2H3.6V7.2Z" />
+    </svg>
+  );
+}
+
+export function InvoiceIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M7 3.8h10.2v16.4L14.8 18l-2.2 2.2-2.2-2.2-3.4 2.2V3.8Z" />
+      <path d="M9.2 8.4h5.6M9.2 11.4h5.6M9.2 14.4h3.2" />
+    </svg>
+  );
+}
+
+export function ChartIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M4.2 19.2h15.6M7.2 16.2V10M12 16.2V6.4M16.8 16.2v-8" />
+    </svg>
+  );
+}
+
+export function ChatIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M5.2 5.4h13.6v9.2H9.4L5.2 18.2V5.4Z" />
+    </svg>
+  );
+}
+
+export function FactoryIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M3.4 19.4V11.2l5.2 3.2V11.2l5.2 3.2V7.2h6.8v12.2" />
+      <path d="M14.2 10.2v-2M16.8 10.2v-2M19.4 10.2v-2" />
+    </svg>
+  );
+}
+
+export function LayersIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="m12 4.4 8 4.2-8 4.2-8-4.2 8-4.2Z" />
+      <path d="m4 13.2 8 4.2 8-4.2M4 16.8l8 4.2 8-4.2" />
+    </svg>
+  );
+}

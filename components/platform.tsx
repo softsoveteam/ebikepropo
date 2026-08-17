@@ -1,21 +1,21 @@
-import { ApiIcon, DashboardIcon, MonitorIcon, PhoneAppIcon } from "./icons";
+import { DashboardIcon, FunnelIcon, InvoiceIcon, UsersIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const products = [
   {
-    icon: MonitorIcon,
-    title: "Next.js user website",
-    copy: "Public booking, service catalog, live status, ratings, and SEO-ready pages for EV owners.",
+    icon: FunnelIcon,
+    title: "Sales workspace",
+    copy: "Lead capture, pipeline, follow-ups, and conversion — so the floor never loses an enquiry.",
+  },
+  {
+    icon: UsersIcon,
+    title: "Office workspace",
+    copy: "Customer records, tasks, files, and handover queues. Same data sales just updated.",
   },
   {
     icon: DashboardIcon,
-    title: "Next.js admin panel",
-    copy: "Garage onboarding, job board, parts inventory, payouts, and ops control in one console.",
-  },
-  {
-    icon: PhoneAppIcon,
-    title: "Flutter iOS + Android",
-    copy: "Customer and partner apps with OTP login, Maps tracking, wallet, SOS, and push alerts.",
+    title: "Command dashboard",
+    copy: "Live numbers for owners: pipeline, customers, open jobs, unpaid invoices — click through.",
   },
 ];
 
@@ -25,11 +25,11 @@ export function Platform() {
       <Reveal>
         <SectionLabel>What we will ship</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Three products. One super-powerful API.
+          Custom CRM. One platform for the whole office.
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          User web and admin run on Next.js. Mobile is Flutter. Both talk to a Python 3.13 + Go
-          API layer for speed, realtime, and scale.
+          We do not drop a generic product on your team. Softsove designs the modules your industry
+          actually needs — then trains sales and office on the same system.
         </p>
       </Reveal>
 
@@ -48,11 +48,10 @@ export function Platform() {
       </div>
 
       <Reveal className="mt-5 flex items-center gap-3 rounded-[28px] border border-violet/25 bg-violet/10 px-6 py-5">
-        <ApiIcon className="h-6 w-6 shrink-0 text-lilac" />
+        <InvoiceIcon className="h-6 w-6 shrink-0 text-lilac" />
         <p className="text-sm leading-6 text-white/75">
-          <span className="font-semibold text-white">Python + Go API</span> — latest Python for
-          orchestration, sockets, and SEO jobs; Go for high-throughput booking, location, and
-          payment routes.
+          <span className="font-semibold text-white">Modules if required</span> — project tracking
+          and invoicing are included when the industry needs them, not bolted on as clutter.
         </p>
       </Reveal>
     </Section>

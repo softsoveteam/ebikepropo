@@ -2,14 +2,14 @@ import { ArrowRightIcon, CheckIcon, HandshakeIcon, TargetIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const steps = [
-  { n: "01", title: "Open the app", copy: "OTP login and share live location." },
-  { n: "02", title: "Choose help", copy: "Roadside, service, parts, or SOS." },
-  { n: "03", title: "Match a garage", copy: "Nearest verified EV expert." },
-  { n: "04", title: "Pay & track", copy: "Wallet checkout and live ETA." },
-  { n: "05", title: "Rate & move", copy: "Feedback that improves the network." },
+  { n: "01", title: "Capture the lead", copy: "Call, walk-in, or website — one record." },
+  { n: "02", title: "Work the pipeline", copy: "Sales qualifies, follows up, proposes." },
+  { n: "03", title: "Convert", copy: "Won deals become customers instantly." },
+  { n: "04", title: "Office delivers", copy: "Projects and tasks on the same account." },
+  { n: "05", title: "Invoice & close", copy: "Bill if needed. History stays forever." },
 ];
 
-const partner = ["Connect", "Earn", "Grow", "Succeed"];
+const promise = ["Capture", "Handover", "Deliver", "Collect"];
 
 export function Journeys() {
   return (
@@ -17,7 +17,7 @@ export function Journeys() {
       <Reveal>
         <SectionLabel>How it works</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          A five-step customer path. A four-word partner promise.
+          A five-step company path. Sales in, office out, one customer.
         </h2>
       </Reveal>
 
@@ -43,16 +43,16 @@ export function Journeys() {
             <p className="text-sm font-semibold uppercase tracking-wider">Our vision</p>
           </div>
           <p className="mt-3 text-xl font-bold text-white">
-            Give garage workers and SME owners a real chance to earn — while EV customers get
-            help in minutes, not days.
+            Put the whole business on one platform — so the next hire, the next branch, and the
+            next invoice do not need another spreadsheet.
           </p>
           <p className="mt-3 text-sm leading-6 text-white/50">
-            We collect garage name, location, services, and capacity so matching stays honest.
-            Partners get jobs. Customers get a solution.
+            Softsove custom CRM is shaped around your industry. You get the modules you need, not
+            a catalogue of features you will never open.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-3">
-          {partner.map((word) => (
+          {promise.map((word) => (
             <div
               key={word}
               className="flex items-center gap-2 rounded-2xl border border-white/8 bg-white/[0.03] px-4 py-4"
@@ -64,7 +64,7 @@ export function Journeys() {
         </div>
         <div className="lg:col-span-2 flex items-center gap-2 text-sm text-white/45">
           <HandshakeIcon className="h-4 w-4 text-lilac" />
-          Unique selling point: one EV garage network for owners and earners.
+          Unique selling point: sales and office finally share the same customer timeline.
         </div>
       </Reveal>
     </Section>
