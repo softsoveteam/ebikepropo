@@ -1,26 +1,26 @@
-import { ClockIcon, EyeOffIcon, GridOffIcon, ChatIcon } from "./icons";
+import { ClockIcon, EyeOffIcon, GridOffIcon, SearchIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const pains = [
   {
-    icon: ChatIcon,
-    title: "Leads live in chats",
-    copy: "WhatsApp, Excel, and memory. The next follow-up depends on who remembered.",
+    icon: SearchIcon,
+    title: "Invisible in search",
+    copy: "Domain Authority 2. Effectively zero organic visitors. Four keywords in the top 100 — all on page nine or worse.",
   },
   {
     icon: EyeOffIcon,
-    title: "Two teams, two truths",
-    copy: "Sales closes a deal. Office cannot see the history, files, or what was promised.",
-  },
-  {
-    icon: ClockIcon,
-    title: "Slow handover",
-    copy: "Projects and invoices start late because the customer record is still a thread.",
+    title: "Product page cannot rank",
+    copy: "Broken canonicals point Google at a dead URL. No Product schema. Merchant Center is not connected.",
   },
   {
     icon: GridOffIcon,
-    title: "No single platform",
-    copy: "Off-the-shelf CRMs force your industry into their boxes — or you keep patching tools.",
+    title: "Almost no footprint",
+    copy: "About eight indexed pages. No blog. No privacy, terms, shipping or returns. Contact still has placeholder text.",
+  },
+  {
+    icon: ClockIcon,
+    title: "Flying blind",
+    copy: "Google Search Console, Bing Webmaster Tools and GA4 are not connected. Decisions have no search data behind them.",
   },
 ];
 
@@ -28,14 +28,14 @@ export function Problem() {
   return (
     <Section id="problem">
       <Reveal>
-        <SectionLabel>The problem we are trying to solve</SectionLabel>
+        <SectionLabel>Where mydrprime.com stands today</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Growth is not the gap.{" "}
-          <span className="text-lilac">The operating system is.</span>
+          Strong pillow. Strong brand.{" "}
+          <span className="text-lilac">Zero search visibility.</span>
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          Most industries already have demand. What they lack is one system where sales captures
-          work and office delivers it — without losing the customer in between.
+          Dr.Prime already has CertiPUR-US foam, cooling fabric and a 30-night trial. What it does
+          not have is authority, indexed content, or a product page Google can trust.
         </p>
       </Reveal>
 
@@ -55,11 +55,12 @@ export function Problem() {
 
       <Reveal className="mt-8 overflow-hidden rounded-3xl border border-white/8 bg-gradient-to-r from-violet/20 to-transparent p-6 sm:p-8">
         <p className="text-lg font-semibold text-white sm:text-xl">
-          The real problem is not “we need software.” It is that{" "}
-          <span className="text-lilac">sales and office are not on the same platform.</span>
+          None of this is a criticism. This is what a new site looks like{" "}
+          <span className="text-lilac">before SEO work has been done.</span>
         </p>
         <p className="mt-2 text-sm text-white/55">
-          Softsove custom CRM is built for your industry — not a generic pipeline you have to fight.
+          24 backlinks, 9 referring domains, no page-one keywords. The raw material is strong. Search
+          is the missing layer.
         </p>
       </Reveal>
     </Section>

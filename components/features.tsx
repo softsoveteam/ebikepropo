@@ -2,60 +2,60 @@ import {
   BellIcon,
   FolderIcon,
   FunnelIcon,
-  InvoiceIcon,
   LockIcon,
+  MapsIcon,
+  SearchIcon,
+  SeoIcon,
   StarIcon,
-  TargetIcon,
-  UsersIcon,
   WalletIcon,
 } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const features = [
   {
-    icon: FunnelIcon,
-    title: "Lead module",
-    copy: "Capture, assign, follow up, and score every enquiry. Pipeline stages you can click.",
+    icon: SeoIcon,
+    title: "Technical SEO",
+    copy: "Canonicals, crawl errors, XML sitemaps, robots.txt, Core Web Vitals, mobile, HTTPS, legacy URL cleanup.",
   },
   {
-    icon: UsersIcon,
-    title: "Customer module",
-    copy: "One account after the win — contacts, history, files, and the promise sales made.",
-  },
-  {
-    icon: FolderIcon,
-    title: "Project module — if needed",
-    copy: "Jobs, sites, retainers, or implementations. Office updates status; sales still sees it.",
-  },
-  {
-    icon: InvoiceIcon,
-    title: "Invoice module — if needed",
-    copy: "Raise, send, and mark paid from the customer record. No parallel billing sheet.",
-  },
-  {
-    icon: TargetIcon,
-    title: "Roles for sales & office",
-    copy: "Each team sees the screens they need. Owners see the full board.",
-  },
-  {
-    icon: BellIcon,
-    title: "Reminders & activity",
-    copy: "Follow-ups, overdue invoices, and handover tasks land on the right desk.",
-  },
-  {
-    icon: WalletIcon,
-    title: "Reports that owners use",
-    copy: "Pipeline value, conversion, collections, and workload — live, not month-end Excel.",
+    icon: SearchIcon,
+    title: "On-page SEO",
+    copy: "Every title, meta description, H1 and image alt rewritten. Keyword mapping so pages do not compete.",
   },
   {
     icon: LockIcon,
-    title: "Secure access",
-    copy: "Login, permissions, and an audit trail so customer data stays inside the company.",
+    title: "Meta & schema",
+    copy: "Product, Review, FAQ, HowTo, Organization and Breadcrumb. Strip obsolete meta keywords.",
+  },
+  {
+    icon: FolderIcon,
+    title: "Monthly blog posts",
+    copy: "15+ articles in six months, 1,200–1,800 words, internally linked into the pillow page and force-indexed.",
+  },
+  {
+    icon: FunnelIcon,
+    title: "Off-page & links",
+    copy: "Tiered programme: authority, foundation and volume. Natural anchor mix. Full backlink log you can verify.",
+  },
+  {
+    icon: WalletIcon,
+    title: "Merchant Center",
+    copy: "Claim, verify, product feed, diagnostics — so Shopping and free listings can show the Dr.Prime pillow.",
+  },
+  {
+    icon: MapsIcon,
+    title: "Search Console stack",
+    copy: "Google Search Console, Bing Webmaster Tools (covers Yahoo) and GA4 connected and monitored.",
   },
   {
     icon: StarIcon,
-    title: "Industry-shaped fields",
-    copy: "Custom fields, statuses, and workflows for how your trade actually runs.",
+    title: "AI search visibility",
+    copy: "llms.txt, answer-format content, entity building and prompt tracking across ChatGPT, Perplexity and AI Overviews.",
+  },
+  {
+    icon: BellIcon,
+    title: "Monthly reporting",
+    copy: "Impressions, clicks, rankings, index coverage, content shipped, AI mentions and next month’s plan.",
   },
 ];
 
@@ -63,9 +63,9 @@ export function Features() {
   return (
     <Section id="modules">
       <Reveal>
-        <SectionLabel>Product modules</SectionLabel>
+        <SectionLabel>Full SEO scope</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Core CRM plus the modules your industry actually needs.
+          On-page, off-page, technical, content — and the product feed.
         </h2>
       </Reveal>
       <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

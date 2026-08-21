@@ -1,11 +1,12 @@
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const included = [
-  "Lead and customer modules",
-  "Sales + office workspaces",
-  "Live dashboard and reports",
-  "Project or invoice modules if required",
-  "Training and launch support",
+  "Full technical, on-page and off-page SEO",
+  "Monthly blog posts, mapped and indexed",
+  "Website redesign and restructure with us",
+  "Meta, schema and product-page ranking",
+  "Google Merchant Center connection",
+  "Monthly ranking and work report",
 ];
 
 export function Investment() {
@@ -14,11 +15,11 @@ export function Investment() {
       <Reveal>
         <SectionLabel>Investment</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Estimated cost: ₹1,50,000 + GST.
+          ₹25,000 / month + GST.
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          This is an estimate to plan the budget — not a final quote. Final costing is confirmed
-          after discovery, based on the modules your industry actually needs.
+          Main SEO retainer only. Digital PR is optional. Minimum contract is six months. 80%
+          advance to start. Estimated commercial — not a final tax invoice.
         </p>
       </Reveal>
 
@@ -26,7 +27,7 @@ export function Investment() {
         <Reveal>
           <div className="h-full rounded-[28px] border border-white/8 bg-[#0b0b0f] p-7 sm:p-8">
             <p className="text-sm font-semibold uppercase tracking-wider text-lilac">
-              Typically includes
+              Included in the monthly retainer
             </p>
             <ul className="mt-6 space-y-3">
               {included.map((item) => (
@@ -36,23 +37,49 @@ export function Investment() {
                 </li>
               ))}
             </ul>
-            <p className="mt-8 text-sm leading-6 text-white/45">
-              Scope is shaped around your sales and office workflow. Extra industry modules are
-              priced only if you need them.
-            </p>
+            <div className="mt-8 rounded-2xl border border-white/10 bg-white/[0.03] p-5">
+              <p className="text-[12px] font-semibold uppercase tracking-wider text-white/40">
+                Optional · Digital PR
+              </p>
+              <p className="mt-2 text-2xl font-extrabold text-white">₹25,000 – ₹55,000 / month</p>
+              <p className="mt-2 text-sm leading-6 text-white/50">
+                Press placements, syndication and journalist outreach — scaled to the budget you
+                choose. Not required to start SEO.
+              </p>
+            </div>
           </div>
         </Reveal>
 
         <Reveal delay={0.08}>
           <div className="flex h-full flex-col justify-between rounded-[28px] bg-violet p-7 text-white sm:p-8">
             <div>
-              <p className="text-sm text-white/70">Estimated cost · not final</p>
-              <p className="mt-2 text-5xl font-extrabold tracking-tight">₹1,50,000</p>
-              <p className="mt-2 text-lg font-semibold text-white/85">+ GST</p>
+              <p className="text-sm text-white/70">SEO programme · estimated</p>
+              <p className="mt-2 text-5xl font-extrabold tracking-tight">₹25,000</p>
+              <p className="mt-2 text-lg font-semibold text-white/85">per month + GST</p>
+              <div className="mt-8 space-y-3 text-sm text-white/80">
+                <p className="flex justify-between gap-4">
+                  <span>Minimum term</span>
+                  <span className="font-semibold">6 months</span>
+                </p>
+                <p className="flex justify-between gap-4">
+                  <span>6-month estimate</span>
+                  <span className="font-semibold">₹1,50,000 + GST</span>
+                </p>
+                <p className="flex justify-between gap-4">
+                  <span>Advance to start</span>
+                  <span className="font-semibold">80%</span>
+                </p>
+              </div>
+              <div className="mt-5 border-t border-white/20 pt-4">
+                <p className="flex justify-between text-lg font-bold">
+                  <span>Advance (ex-GST)</span>
+                  <span>₹1,20,000</span>
+                </p>
+              </div>
             </div>
             <p className="mt-10 text-sm leading-6 text-white/75">
-              Final commercial will be shared after we map your modules. Treat this number as a
-              planning estimate only.
+              80% of the six-month SEO retainer is payable in advance. PR budget, if approved, is
+              billed separately each month.
             </p>
           </div>
         </Reveal>

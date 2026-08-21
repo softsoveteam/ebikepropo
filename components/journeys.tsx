@@ -2,14 +2,14 @@ import { ArrowRightIcon, CheckIcon, HandshakeIcon, TargetIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const steps = [
-  { n: "01", title: "Capture the lead", copy: "Call, walk-in, or website — one record." },
-  { n: "02", title: "Work the pipeline", copy: "Sales qualifies, follows up, proposes." },
-  { n: "03", title: "Convert", copy: "Won deals become customers instantly." },
-  { n: "04", title: "Office delivers", copy: "Projects and tasks on the same account." },
-  { n: "05", title: "Invoice & close", copy: "Bill if needed. History stays forever." },
+  { n: "01", title: "Fix the faults", copy: "Canonicals, GSC, schema, legal pages." },
+  { n: "02", title: "Restructure the site", copy: "Product, use-case, comparison, blog." },
+  { n: "03", title: "Publish content", copy: "Monthly blogs mapped to real volume." },
+  { n: "04", title: "Build authority", copy: "Tiered links. Optional digital PR." },
+  { n: "05", title: "Rank & report", copy: "Product keywords, Shopping, AI mentions." },
 ];
 
-const promise = ["Capture", "Handover", "Deliver", "Collect"];
+const promise = ["Fix", "Publish", "Rank", "Report"];
 
 export function Journeys() {
   return (
@@ -17,7 +17,7 @@ export function Journeys() {
       <Reveal>
         <SectionLabel>How it works</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          A five-step company path. Sales in, office out, one customer.
+          Fix, then build, then scale. That order is deliberate.
         </h2>
       </Reveal>
 
@@ -40,15 +40,15 @@ export function Journeys() {
         <div>
           <div className="flex items-center gap-2 text-lilac">
             <TargetIcon className="h-5 w-5" />
-            <p className="text-sm font-semibold uppercase tracking-wider">Our vision</p>
+            <p className="text-sm font-semibold uppercase tracking-wider">Our commitment</p>
           </div>
           <p className="mt-3 text-xl font-bold text-white">
-            Put the whole business on one platform — so the next hire, the next branch, and the
-            next invoice do not need another spreadsheet.
+            SEO does not produce results in month one. Impressions move first. Month four is
+            typically where traffic becomes obvious — then it compounds.
           </p>
           <p className="mt-3 text-sm leading-6 text-white/50">
-            Softsove custom CRM is shaped around your industry. You get the modules you need, not
-            a catalogue of features you will never open.
+            We log every link. We tell you when something is not working. Rankings, impressions and
+            clicks decide whether the work succeeded — not vanity screenshots.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-3">
@@ -64,7 +64,7 @@ export function Journeys() {
         </div>
         <div className="lg:col-span-2 flex items-center gap-2 text-sm text-white/45">
           <HandshakeIcon className="h-4 w-4 text-lilac" />
-          Unique selling point: sales and office finally share the same customer timeline.
+          Prepared August 2026 · Soham Patel, SEO & Performance Lead · Softsove
         </div>
       </Reveal>
     </Section>

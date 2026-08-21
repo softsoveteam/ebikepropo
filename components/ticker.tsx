@@ -1,14 +1,14 @@
 import { StarBurstIcon } from "./icons";
 
 const items = [
-  "CUSTOM CRM",
-  "LEAD MODULE",
-  "CUSTOMER MODULE",
-  "SALES OPS",
-  "OFFICE WORKFLOW",
-  "PROJECTS",
-  "INVOICING",
-  "ONE PLATFORM",
+  "TECHNICAL SEO",
+  "ON-PAGE",
+  "OFF-PAGE",
+  "MONTHLY BLOGS",
+  "SCHEMA",
+  "MERCHANT CENTER",
+  "DIGITAL PR",
+  "AI SEARCH",
 ];
 
 export function Ticker() {

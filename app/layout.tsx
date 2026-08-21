@@ -9,9 +9,9 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Custom CRM for Industries | Softsove Private Limited",
+  title: "Dr.Prime SEO Growth Proposal | Softsove Private Limited",
   description:
-    "Softsove custom CRM proposal for Vatsal — lead, customer, project, and invoice modules on one platform for sales and office teams. Estimated cost ₹1,50,000 + GST, not a final quote.",
+    "Softsove SEO programme for Dr.Prime (mydrprime.com) — technical, on-page, off-page, monthly blogs, site restructure, Merchant Center. ₹25,000/month + GST. Min 6 months. 80% advance.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

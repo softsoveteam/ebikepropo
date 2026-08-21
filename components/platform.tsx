@@ -1,21 +1,21 @@
-import { DashboardIcon, FunnelIcon, InvoiceIcon, UsersIcon } from "./icons";
+import { DashboardIcon, MonitorIcon, SeoIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const products = [
   {
-    icon: FunnelIcon,
-    title: "Sales workspace",
-    copy: "Lead capture, pipeline, follow-ups, and conversion — so the floor never loses an enquiry.",
+    icon: MonitorIcon,
+    title: "Redesign & restructure",
+    copy: "We rebuild information architecture with you — product, use-case, comparison, legal and blog — so Google has something worth ranking.",
   },
   {
-    icon: UsersIcon,
-    title: "Office workspace",
-    copy: "Customer records, tasks, files, and handover queues. Same data sales just updated.",
+    icon: SeoIcon,
+    title: "Full SEO programme",
+    copy: "Technical, on-page, monthly blogs, off-page and AI search. Meta, schema, sitemaps, IndexNow, and force-indexing on every new page.",
   },
   {
     icon: DashboardIcon,
-    title: "Command dashboard",
-    copy: "Live numbers for owners: pipeline, customers, open jobs, unpaid invoices — click through.",
+    title: "Merchant Center + product SEO",
+    copy: "Connect Google Merchant Center, submit a clean feed, and rank the pillow page on relevant commercial keywords.",
   },
 ];
 
@@ -25,11 +25,11 @@ export function Platform() {
       <Reveal>
         <SectionLabel>What we will ship</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Custom CRM. One platform for the whole office.
+          A complete SEO programme — not a partial one.
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          We do not drop a generic product on your team. Softsove designs the modules your industry
-          actually needs — then trains sales and office on the same system.
+          Every link is logged. Every ranking is tracked. You get a monthly report with impressions,
+          clicks, positions and exactly what was done.
         </p>
       </Reveal>
 
@@ -46,14 +46,6 @@ export function Platform() {
           </Reveal>
         ))}
       </div>
-
-      <Reveal className="mt-5 flex items-center gap-3 rounded-[28px] border border-violet/25 bg-violet/10 px-6 py-5">
-        <InvoiceIcon className="h-6 w-6 shrink-0 text-lilac" />
-        <p className="text-sm leading-6 text-white/75">
-          <span className="font-semibold text-white">Modules if required</span> — project tracking
-          and invoicing are included when the industry needs them, not bolted on as clutter.
-        </p>
-      </Reveal>
     </Section>
   );
 }

@@ -14,11 +14,11 @@ import {
 } from "./icons";
 
 const links = [
-  { href: "#problem", label: "Problem" },
-  { href: "#solution", label: "Solution" },
-  { href: "#modules", label: "Modules" },
-  { href: "#demo", label: "Live CRM" },
-  { href: "#timeline", label: "Timeline" },
+  { href: "#problem", label: "Audit" },
+  { href: "#solution", label: "Keywords" },
+  { href: "#modules", label: "Scope" },
+  { href: "#demo", label: "Live report" },
+  { href: "#timeline", label: "Roadmap" },
   { href: "#investment", label: "Investment" },
   { href: "#why-us", label: "Why Us" },
 ];
@@ -96,7 +96,7 @@ export function Navbar() {
           </div>
           <a
             href="tel:+919978404123"
-            className="flex h-11 w-11 items-center justify-center rounded-full bg-phone text-white shadow-[0_0_24px_rgba(27,122,61,0.45)]"
+            className="flex h-11 w-11 items-center justify-center rounded-full bg-violet text-white shadow-[0_0_24px_rgba(124,58,237,0.45)]"
             aria-label="Call Softsove"
           >
             <PhoneIcon className="h-5 w-5" />

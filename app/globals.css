@@ -6,7 +6,6 @@
   --muted: #a1a1aa;
   --violet: #7c3aed;
   --lilac: #a78bfa;
-  --phone: #1b7a3d;
   --line: rgba(255, 255, 255, 0.08);
 }
 
@@ -16,7 +15,6 @@
   --color-muted: var(--muted);
   --color-violet: var(--violet);
   --color-lilac: var(--lilac);
-  --color-phone: var(--phone);
   --color-line: var(--line);
   --font-sans: var(--font-plus-jakarta);
 }

@@ -1,10 +1,10 @@
 import { Reveal, Section } from "./ui";
 
 const stats = [
-  { value: "20+", label: "Team members" },
-  { value: "1000+", label: "Project deliveries" },
-  { value: "1 month", label: "Starter launch" },
-  { value: "₹1,50,000", label: "+ GST estimated" },
+  { value: "DA 2", label: "Today · target 22–30" },
+  { value: "~0", label: "Organic visitors now" },
+  { value: "6 mo", label: "Minimum contract" },
+  { value: "₹25,000", label: "/ month + GST" },
 ];
 
 export function TrustStrip() {

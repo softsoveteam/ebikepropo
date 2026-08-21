@@ -14,12 +14,12 @@ export function WhySoftsove() {
       <Reveal>
         <SectionLabel>Why Softsove Private Limited</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Custom software that sales and office will actually open every morning.
+          SEO and performance marketing that you can actually verify.
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          From innovation to implementation, we drive the future of AI solutions. Softsove is an
-          Anand-based product studio (incorporated 3 November 2021) led by Managing Director
-          Dhruvik Patel.
+          We work in a deliberate order, we log every link we build, and we tell you when something
+          is not working rather than burying it. Softsove is an Anand-based studio led by Managing
+          Director Dhruvik Patel. SEO lead: Soham Patel.
         </p>
       </Reveal>
 
