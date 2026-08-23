@@ -18,7 +18,7 @@ export function Contact() {
       `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\n\n${message}`,
     );
     window.location.href = `mailto:care@softsove.com?subject=${encodeURIComponent(
-      "Dr.Prime SEO Proposal — Let's Connect",
+      "Hostel Smart Screen Proposal — Let's Connect",
     )}&body=${body}`;
     setSent(true);
   }
@@ -29,11 +29,11 @@ export function Contact() {
         <Reveal>
           <SectionLabel>Let&apos;s connect</SectionLabel>
           <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-            Put Dr.Prime on page one.
+            Put a safe line home on the hostel wall.
           </h2>
           <p className="mt-4 text-[15px] leading-7 text-white/60">
-            Ready to start the six-month SEO programme for mydrprime.com? Write to us and we will
-            lock Month 1 — audit fixes, Merchant Center, and the first articles.
+            Ready to pilot the Digital Smart Screen? Write to us and we will map classrooms, NFC
+            IDs, and the first mount point.
           </p>
           <div className="mt-8 space-y-3 text-sm text-white/70">
             <a href="mailto:care@softsove.com" className="flex items-center gap-2 hover:text-white">
@@ -84,7 +84,7 @@ export function Contact() {
                   name="message"
                   rows={4}
                   className="mt-2 w-full resize-none rounded-xl border border-white/10 bg-black/40 px-4 py-3 text-white outline-none focus:border-lilac"
-                  defaultValue="I would like to proceed with the Dr.Prime SEO programme for mydrprime.com."
+                  defaultValue="I would like to proceed with the Hostel Digital Smart Screen proposal."
                 />
               </label>
             </div>

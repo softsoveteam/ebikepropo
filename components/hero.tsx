@@ -1,4 +1,4 @@
-import { SeoDemo } from "./seo-demo";
+import { TabletDemo } from "./tablet-demo";
 import { PlaneIcon } from "./icons";
 
 function ImaginationBadge() {
@@ -31,30 +31,30 @@ export function Hero() {
             Prepared by Softsove Private Limited
           </span>
           <span className="rounded-full border border-violet/30 bg-violet/10 px-3 py-1 text-lilac">
-            SEO Growth Proposal
+            Hostel Smart Screen
           </span>
-          <span>Prepared for Dr.Prime · mydrprime.com</span>
+          <span>Wall-mounted tablet · NFC · timed parent calls</span>
         </div>
 
         <div className="grid items-end gap-10 lg:grid-cols-[1.15fr_0.85fr]">
           <div>
             <div className="mb-5 inline-flex items-center gap-2 text-[13px] font-medium text-lilac">
               <span className="inline-block h-2 w-2 rounded-[2px] bg-violet" />
-              Technical · On-page · Content · Off-page · AI search
+              From Innovation To Implementation, We Drive The Future Of AI Solutions
             </div>
             <h1 className="max-w-3xl text-4xl font-extrabold leading-[1.05] tracking-tight text-white sm:text-6xl lg:text-[68px]">
-              Rank the pillow.
+              Call home.
               <br />
-              Grow Dr.Prime.
+              Not anyone else.
             </h1>
             <p className="mt-5 text-[15px] italic text-lilac">
-              Full SEO for mydrprime.com — plus a site restructure with us.
+              A wall screen for hostel rooms — NFC ID tap, approved contacts only.
             </p>
           </div>
           <p className="max-w-md text-[15px] leading-7 text-white/65 lg:mb-3 lg:justify-self-end">
-            The brand and product are strong. Search is not. We fix technical faults, rebuild meta
-            and schema, rank product pages on relevant keywords, publish monthly blogs, and connect
-            Merchant Center. Click the live audit below.
+            Students tap their school ID. Parent numbers appear by classroom. A 10 or 20 minute
+            timer ends the call by itself. No dial pad. Emergency desks and a four-finger fire
+            swipe stay on the wall. Click the live tablet below.
           </p>
         </div>
 
@@ -62,12 +62,8 @@ export function Hero() {
           <div className="aurora-orb absolute left-1/2 top-8 h-64 w-[70%] -translate-x-1/2 rounded-full bg-violet/30" />
           <div className="relative">
             <ImaginationBadge />
-            <SeoDemo />
+            <TabletDemo />
           </div>
-          <p className="mt-4 text-center text-[12px] text-white/40">
-            Click Overview, Audit, Keywords, Content, Authority, Merchant — this is the actual
-            August 2026 baseline, not a screenshot.
-          </p>
         </div>
       </div>
     </section>

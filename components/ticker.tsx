@@ -1,14 +1,14 @@
 import { StarBurstIcon } from "./icons";
 
 const items = [
-  "TECHNICAL SEO",
-  "ON-PAGE",
-  "OFF-PAGE",
-  "MONTHLY BLOGS",
-  "SCHEMA",
-  "MERCHANT CENTER",
-  "DIGITAL PR",
-  "AI SEARCH",
+  "NFC ID TAP",
+  "NO DIAL PAD",
+  "CLASSROOM CONTACTS",
+  "10 / 20 MIN TIMER",
+  "AUTO DISCONNECT",
+  "FIRE GESTURE",
+  "EMERGENCY DESKS",
+  "WALL SCREEN",
 ];
 
 export function Ticker() {

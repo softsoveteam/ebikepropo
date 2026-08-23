@@ -520,3 +520,30 @@ export function LayersIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function NfcIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M6.4 8.2a8 8 0 0 1 0 7.6M9.2 9.6a5.4 5.4 0 0 1 0 4.8M14.8 9.6a5.4 5.4 0 0 0 0 4.8M17.6 8.2a8 8 0 0 0 0 7.6" />
+      <circle cx="12" cy="12" r="1.2" fill="currentColor" />
+    </svg>
+  );
+}
+
+export function FlameIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <path d="M12 3.6s2.8 3.2 2.8 6.2a2.8 2.8 0 0 1-5.6 0C9.2 6.8 12 3.6 12 3.6Z" />
+      <path d="M7.2 13.2c0 3.2 2.2 5.4 4.8 5.4s4.8-2.2 4.8-5.4c0-1.4-.6-2.8-1.4-3.8" />
+    </svg>
+  );
+}
+
+export function CrossIcon(props: IconProps) {
+  return (
+    <svg {...base(props)}>
+      <circle cx="12" cy="12" r="8.2" />
+      <path d="M12 7.6v8.8M8.2 12h7.6" />
+    </svg>
+  );
+}

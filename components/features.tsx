@@ -1,61 +1,61 @@
 import {
   BellIcon,
-  FolderIcon,
-  FunnelIcon,
+  ClockIcon,
+  FlameIcon,
   LockIcon,
-  MapsIcon,
-  SearchIcon,
-  SeoIcon,
-  StarIcon,
+  NfcIcon,
+  PhoneIcon,
+  ShieldIcon,
+  UsersIcon,
   WalletIcon,
 } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const features = [
   {
-    icon: SeoIcon,
-    title: "Technical SEO",
-    copy: "Canonicals, crawl errors, XML sitemaps, robots.txt, Core Web Vitals, mobile, HTTPS, legacy URL cleanup.",
+    icon: NfcIcon,
+    title: "NFC school ID",
+    copy: "Tap the card on the reader. The screen loads only that student’s approved contacts.",
   },
   {
-    icon: SearchIcon,
-    title: "On-page SEO",
-    copy: "Every title, meta description, H1 and image alt rewritten. Keyword mapping so pages do not compete.",
+    icon: UsersIcon,
+    title: "Contacts by classroom",
+    copy: "Students are organised by class, room, and bed. Office updates parents without touching the wall unit.",
+  },
+  {
+    icon: ClockIcon,
+    title: "10 / 20 minute timer",
+    copy: "Customisable countdown. When it hits zero the call disconnects on its own.",
   },
   {
     icon: LockIcon,
-    title: "Meta & schema",
-    copy: "Product, Review, FAQ, HowTo, Organization and Breadcrumb. Strip obsolete meta keywords.",
+    title: "No dial pad",
+    copy: "Unauthorised numbers cannot be typed. If it is not on the card record, it cannot be called.",
   },
   {
-    icon: FolderIcon,
-    title: "Monthly blog posts",
-    copy: "15+ articles in six months, 1,200–1,800 words, internally linked into the pillow page and force-indexed.",
+    icon: PhoneIcon,
+    title: "Idle home screen",
+    copy: "Date, time, day, temperature, and hostel notices until the next ID tap.",
   },
   {
-    icon: FunnelIcon,
-    title: "Off-page & links",
-    copy: "Tiered programme: authority, foundation and volume. Natural anchor mix. Full backlink log you can verify.",
+    icon: ShieldIcon,
+    title: "Emergency desks",
+    copy: "Fire, medical, police, and hostel management — always one tap from the wall.",
   },
   {
-    icon: WalletIcon,
-    title: "Merchant Center",
-    copy: "Claim, verify, product feed, diagnostics — so Shopping and free listings can show the Dr.Prime pillow.",
-  },
-  {
-    icon: MapsIcon,
-    title: "Search Console stack",
-    copy: "Google Search Console, Bing Webmaster Tools (covers Yahoo) and GA4 connected and monitored.",
-  },
-  {
-    icon: StarIcon,
-    title: "AI search visibility",
-    copy: "llms.txt, answer-format content, entity building and prompt tracking across ChatGPT, Perplexity and AI Overviews.",
+    icon: FlameIcon,
+    title: "Gesture fire alarm",
+    copy: "Four-finger swipe down triggers the fire alert without opening a menu.",
   },
   {
     icon: BellIcon,
-    title: "Monthly reporting",
-    copy: "Impressions, clicks, rankings, index coverage, content shipped, AI mentions and next month’s plan.",
+    title: "Warden alerts",
+    copy: "Emergency gestures and missed policies can notify hostel management in realtime.",
+  },
+  {
+    icon: WalletIcon,
+    title: "Call log",
+    copy: "Who tapped, who was called, how long it lasted — for the office, not for the corridor.",
   },
 ];
 
@@ -63,9 +63,9 @@ export function Features() {
   return (
     <Section id="modules">
       <Reveal>
-        <SectionLabel>Full SEO scope</SectionLabel>
+        <SectionLabel>Product features</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          On-page, off-page, technical, content — and the product feed.
+          Everything the wall needs. Nothing a student can misuse.
         </h2>
       </Reveal>
       <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

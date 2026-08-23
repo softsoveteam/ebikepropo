@@ -9,9 +9,9 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Dr.Prime SEO Growth Proposal | Softsove Private Limited",
+  title: "Hostel Digital Smart Screen | Softsove Private Limited",
   description:
-    "Softsove SEO programme for Dr.Prime (mydrprime.com) — technical, on-page, off-page, monthly blogs, site restructure, Merchant Center. ₹25,000/month + GST. Min 6 months. 80% advance.",
+    "Wall-mounted hostel tablet with NFC school ID tap, classroom parent contacts, 10/20 minute auto-disconnect, no dial pad, and four-finger fire alarm. Estimated ₹1.10–1.50L + GST.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -1,26 +1,26 @@
-import { ClockIcon, EyeOffIcon, GridOffIcon, SearchIcon } from "./icons";
+import { ClockIcon, EyeOffIcon, GridOffIcon, PhoneIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const pains = [
   {
-    icon: SearchIcon,
-    title: "Invisible in search",
-    copy: "Domain Authority 2. Effectively zero organic visitors. Four keywords in the top 100 — all on page nine or worse.",
-  },
-  {
-    icon: EyeOffIcon,
-    title: "Product page cannot rank",
-    copy: "Broken canonicals point Google at a dead URL. No Product schema. Merchant Center is not connected.",
+    icon: PhoneIcon,
+    title: "Phones are a risk",
+    copy: "Personal mobiles in a hostel mean unknown numbers, late-night calls, and no record of who spoke to whom.",
   },
   {
     icon: GridOffIcon,
-    title: "Almost no footprint",
-    copy: "About eight indexed pages. No blog. No privacy, terms, shipping or returns. Contact still has placeholder text.",
+    title: "Contacts are scattered",
+    copy: "Parent numbers live in registers, WhatsApp, and warden memory — not on the wall when a student needs them.",
   },
   {
     icon: ClockIcon,
-    title: "Flying blind",
-    copy: "Google Search Console, Bing Webmaster Tools and GA4 are not connected. Decisions have no search data behind them.",
+    title: "Calls never end",
+    copy: "Without a timer, a home call can run through study hours. Staff cannot fairly enforce a limit.",
+  },
+  {
+    icon: EyeOffIcon,
+    title: "Emergencies are slow",
+    copy: "Fire, medical, police, and the warden are not one swipe away. Seconds are lost hunting a number.",
   },
 ];
 
@@ -28,14 +28,14 @@ export function Problem() {
   return (
     <Section id="problem">
       <Reveal>
-        <SectionLabel>Where mydrprime.com stands today</SectionLabel>
+        <SectionLabel>The problem we are trying to solve</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Strong pillow. Strong brand.{" "}
-          <span className="text-lilac">Zero search visibility.</span>
+          Hostels need a phone on the wall.{" "}
+          <span className="text-lilac">Not a phone in every pocket.</span>
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          Dr.Prime already has CertiPUR-US foam, cooling fabric and a 30-night trial. What it does
-          not have is authority, indexed content, or a product page Google can trust.
+          Students must reach parents. They must not reach anyone else. Staff need a single screen
+          that is locked to approved contacts, timed calls, and emergency desks.
         </p>
       </Reveal>
 
@@ -55,12 +55,8 @@ export function Problem() {
 
       <Reveal className="mt-8 overflow-hidden rounded-3xl border border-white/8 bg-gradient-to-r from-violet/20 to-transparent p-6 sm:p-8">
         <p className="text-lg font-semibold text-white sm:text-xl">
-          None of this is a criticism. This is what a new site looks like{" "}
-          <span className="text-lilac">before SEO work has been done.</span>
-        </p>
-        <p className="mt-2 text-sm text-white/55">
-          24 backlinks, 9 referring domains, no page-one keywords. The raw material is strong. Search
-          is the missing layer.
+          The real problem is not “students need to call home.” It is that{" "}
+          <span className="text-lilac">they need a locked, shared line — not an open keypad.</span>
         </p>
       </Reveal>
     </Section>

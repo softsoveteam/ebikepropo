@@ -1,21 +1,21 @@
-import { DashboardIcon, MonitorIcon, SeoIcon } from "./icons";
+import { DashboardIcon, MonitorIcon, PhoneAppIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const products = [
   {
-    icon: MonitorIcon,
-    title: "Redesign & restructure",
-    copy: "We rebuild information architecture with you — product, use-case, comparison, legal and blog — so Google has something worth ranking.",
+    icon: PhoneAppIcon,
+    title: "Wall tablet / screen",
+    copy: "Kiosk UI for the hostel corridor or room: home clock, NFC session, timed call, emergency layer. Locked down — no browser, no keypad.",
   },
   {
-    icon: SeoIcon,
-    title: "Full SEO programme",
-    copy: "Technical, on-page, monthly blogs, off-page and AI search. Meta, schema, sitemaps, IndexNow, and force-indexing on every new page.",
+    icon: MonitorIcon,
+    title: "Office admin",
+    copy: "Hostel staff add students by classroom, map NFC IDs, set parent numbers, and choose the 10 / 20 minute policy per block.",
   },
   {
     icon: DashboardIcon,
-    title: "Merchant Center + product SEO",
-    copy: "Connect Google Merchant Center, submit a clean feed, and rank the pillow page on relevant commercial keywords.",
+    title: "Call & alert log",
+    copy: "Every tap, call, hang-up, and emergency gesture is logged so the warden can see who called home and when an alarm fired.",
   },
 ];
 
@@ -25,11 +25,11 @@ export function Platform() {
       <Reveal>
         <SectionLabel>What we will ship</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          A complete SEO programme — not a partial one.
+          Hardware-ready software. One wall, one rule: approved numbers only.
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          Every link is logged. Every ranking is tracked. You get a monthly report with impressions,
-          clicks, positions and exactly what was done.
+          Softsove builds the screen software, NFC flow, timer, emergency gestures, and the office
+          console. The tablet and reader mount on your wall.
         </p>
       </Reveal>
 

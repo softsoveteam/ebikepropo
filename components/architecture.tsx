@@ -1,29 +1,29 @@
 import {
-  FirebaseIcon,
-  MapsIcon,
+  DashboardIcon,
+  LockIcon,
   MonitorIcon,
-  SeoIcon,
+  NfcIcon,
+  PhoneAppIcon,
   SocketIcon,
-  StarIcon,
 } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const layers = [
-  { icon: SeoIcon, title: "Technical crawl", copy: "Canonicals, index, speed, mobile" },
-  { icon: MonitorIcon, title: "Site restructure", copy: "Product, use-case, legal, blog" },
-  { icon: StarIcon, title: "Schema layer", copy: "Product, Review, FAQ, Breadcrumb" },
-  { icon: MapsIcon, title: "GSC + Bing + GA4", copy: "Three engines, one report" },
-  { icon: FirebaseIcon, title: "Merchant Center", copy: "Feed, diagnostics, listings" },
-  { icon: SocketIcon, title: "IndexNow", copy: "Force-index new pages fast" },
+  { icon: PhoneAppIcon, title: "Kiosk tablet OS", copy: "Locked wall screen, no app drawer" },
+  { icon: NfcIcon, title: "NFC reader", copy: "School ID tap → student record" },
+  { icon: MonitorIcon, title: "Admin web console", copy: "Classes, rooms, parent numbers" },
+  { icon: SocketIcon, title: "Voice / SIP layer", copy: "Timed outbound calls only" },
+  { icon: LockIcon, title: "Allow-list dialing", copy: "No keypad, no extra digits" },
+  { icon: DashboardIcon, title: "Logs & alarms", copy: "Calls, taps, fire gesture" },
 ];
 
 export function Architecture() {
   return (
     <Section id="stack">
       <Reveal>
-        <SectionLabel>Foundation</SectionLabel>
+        <SectionLabel>Architecture</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Month 1 work. Nothing else pays off until this is done.
+          A wall unit that only knows approved numbers.
         </h2>
       </Reveal>
       <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -38,9 +38,9 @@ export function Architecture() {
         ))}
       </div>
       <Reveal className="mt-6 rounded-3xl border border-white/8 p-6 text-sm leading-7 text-white/60">
-        Internal linking is how authority reaches the pillow page. Blog posts link up into category
-        pages, category pages link into the product, and the product stays the strongest URL on
-        mydrprime.com.
+        Hardware (tablet, mount, NFC reader, speaker / handset) is specified with you. Softsove
+        ships the software, integrations, and office training so a new student ID can be mapped the
+        same afternoon.
       </Reveal>
     </Section>
   );

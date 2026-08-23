@@ -2,14 +2,14 @@ import { ArrowRightIcon, CheckIcon, HandshakeIcon, TargetIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const steps = [
-  { n: "01", title: "Fix the faults", copy: "Canonicals, GSC, schema, legal pages." },
-  { n: "02", title: "Restructure the site", copy: "Product, use-case, comparison, blog." },
-  { n: "03", title: "Publish content", copy: "Monthly blogs mapped to real volume." },
-  { n: "04", title: "Build authority", copy: "Tiered links. Optional digital PR." },
-  { n: "05", title: "Rank & report", copy: "Product keywords, Shopping, AI mentions." },
+  { n: "01", title: "Idle home", copy: "Date, time, day, temperature on the wall." },
+  { n: "02", title: "Tap ID", copy: "NFC reads the school card." },
+  { n: "03", title: "See contacts", copy: "Only that classroom record appears." },
+  { n: "04", title: "Call home", copy: "10 or 20 minute timer starts." },
+  { n: "05", title: "Auto end", copy: "Time runs out — the line drops." },
 ];
 
-const promise = ["Fix", "Publish", "Rank", "Report"];
+const promise = ["Tap", "Allow-list", "Timer", "Alarm"];
 
 export function Journeys() {
   return (
@@ -17,7 +17,7 @@ export function Journeys() {
       <Reveal>
         <SectionLabel>How it works</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Fix, then build, then scale. That order is deliberate.
+          Five steps for a student. Zero chance to dial a friend.
         </h2>
       </Reveal>
 
@@ -40,15 +40,15 @@ export function Journeys() {
         <div>
           <div className="flex items-center gap-2 text-lilac">
             <TargetIcon className="h-5 w-5" />
-            <p className="text-sm font-semibold uppercase tracking-wider">Our commitment</p>
+            <p className="text-sm font-semibold uppercase tracking-wider">Our vision</p>
           </div>
           <p className="mt-3 text-xl font-bold text-white">
-            SEO does not produce results in month one. Impressions move first. Month four is
-            typically where traffic becomes obvious — then it compounds.
+            Every hostel corridor gets a safe line home — and a silent path to fire, medical, and
+            the warden.
           </p>
           <p className="mt-3 text-sm leading-6 text-white/50">
-            We log every link. We tell you when something is not working. Rankings, impressions and
-            clicks decide whether the work succeeded — not vanity screenshots.
+            Gestures are dedicated. Four fingers down is fire. That is faster than a menu when the
+            room is dark or crowded.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-3">
@@ -64,7 +64,7 @@ export function Journeys() {
         </div>
         <div className="lg:col-span-2 flex items-center gap-2 text-sm text-white/45">
           <HandshakeIcon className="h-4 w-4 text-lilac" />
-          Prepared August 2026 · Soham Patel, SEO & Performance Lead · Softsove
+          Unique selling point: a shared wall phone that cannot call an unapproved number.
         </div>
       </Reveal>
     </Section>
