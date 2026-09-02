@@ -1,21 +1,21 @@
-import { DashboardIcon, MonitorIcon, PhoneAppIcon } from "./icons";
+import { MapsIcon, SeoIcon, StarIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const products = [
   {
-    icon: PhoneAppIcon,
-    title: "Wall tablet / screen",
-    copy: "Kiosk UI for the hostel corridor or room: home clock, NFC session, timed call, emergency layer. Locked down — no browser, no keypad.",
+    icon: StarIcon,
+    title: "Social growth engine",
+    copy: "20 monthly posts, stories, festival creatives, follower boost and 2 AI video reels built around skin, hair and transplant offers.",
   },
   {
-    icon: MonitorIcon,
-    title: "Office admin",
-    copy: "Hostel staff add students by classroom, map NFC IDs, set parent numbers, and choose the 10 / 20 minute policy per block.",
+    icon: SeoIcon,
+    title: "SEO for whole Baroda",
+    copy: "12 keyword blogs every month, area cover pages, on-page optimisation and 10K monthly backlinks with social backlink support.",
   },
   {
-    icon: DashboardIcon,
-    title: "Call & alert log",
-    copy: "Every tap, call, hang-up, and emergency gesture is logged so the warden can see who called home and when an alarm fired.",
+    icon: MapsIcon,
+    title: "Google Business domination",
+    copy: "Regular GBP posts, category and service optimisation, and ranking push on hair transplant clinic near me and other top local searches.",
   },
 ];
 
@@ -23,13 +23,13 @@ export function Platform() {
   return (
     <Section>
       <Reveal>
-        <SectionLabel>What we will ship</SectionLabel>
+        <SectionLabel>What we will run</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Hardware-ready software. One wall, one rule: approved numbers only.
+          One monthly programme. Social, SEO and Maps together.
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          Softsove builds the screen software, NFC flow, timer, emergency gestures, and the office
-          console. The tablet and reader mount on your wall.
+          Softsove commits to ranking DermaGenesis and generating online leads — the same SMM + SEO
+          + business manage approach we run for JIGYA.M, Mitesh Patel MP and TrendyBay NZ.
         </p>
       </Reveal>
 

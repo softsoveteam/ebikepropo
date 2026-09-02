@@ -1,61 +1,61 @@
 import {
   BellIcon,
-  ClockIcon,
-  FlameIcon,
-  LockIcon,
-  NfcIcon,
-  PhoneIcon,
-  ShieldIcon,
+  FolderIcon,
+  FunnelIcon,
+  MapsIcon,
+  SearchIcon,
+  SeoIcon,
+  StarIcon,
+  TargetIcon,
   UsersIcon,
-  WalletIcon,
 } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const features = [
   {
-    icon: NfcIcon,
-    title: "NFC school ID",
-    copy: "Tap the card on the reader. The screen loads only that student’s approved contacts.",
+    icon: StarIcon,
+    title: "20 posts + stories",
+    copy: "Monthly feed and story calendar for Instagram and Facebook, built for clinic visibility.",
   },
   {
-    icon: UsersIcon,
-    title: "Contacts by classroom",
-    copy: "Students are organised by class, room, and bed. Office updates parents without touching the wall unit.",
-  },
-  {
-    icon: ClockIcon,
-    title: "10 / 20 minute timer",
-    copy: "Customisable countdown. When it hits zero the call disconnects on its own.",
-  },
-  {
-    icon: LockIcon,
-    title: "No dial pad",
-    copy: "Unauthorised numbers cannot be typed. If it is not on the card record, it cannot be called.",
-  },
-  {
-    icon: PhoneIcon,
-    title: "Idle home screen",
-    copy: "Date, time, day, temperature, and hostel notices until the next ID tap.",
-  },
-  {
-    icon: ShieldIcon,
-    title: "Emergency desks",
-    copy: "Fire, medical, police, and hostel management — always one tap from the wall.",
-  },
-  {
-    icon: FlameIcon,
-    title: "Gesture fire alarm",
-    copy: "Four-finger swipe down triggers the fire alert without opening a menu.",
+    icon: FunnelIcon,
+    title: "2 AI video reels",
+    copy: "Short AI-assisted reels every month — results, education, and treatment awareness.",
   },
   {
     icon: BellIcon,
-    title: "Warden alerts",
-    copy: "Emergency gestures and missed policies can notify hostel management in realtime.",
+    title: "Festival posts",
+    copy: "Seasonal and festival creatives so DermaGenesis stays culturally present in Vadodara.",
   },
   {
-    icon: WalletIcon,
-    title: "Call log",
-    copy: "Who tapped, who was called, how long it lasted — for the office, not for the corridor.",
+    icon: UsersIcon,
+    title: "Follower boost-up",
+    copy: "Growth support to expand the clinic’s local social audience month on month.",
+  },
+  {
+    icon: FolderIcon,
+    title: "12 SEO blogs / month",
+    copy: "Keyword articles targeting Baroda / Vadodara searches for hair, skin and aesthetics.",
+  },
+  {
+    icon: TargetIcon,
+    title: "Area cover pages",
+    copy: "Local landing and content coverage so nearby areas also find the clinic online.",
+  },
+  {
+    icon: SeoIcon,
+    title: "10K backlinks / month",
+    copy: "Authority building every month, including social media backlink signals.",
+  },
+  {
+    icon: MapsIcon,
+    title: "Google Business posting",
+    copy: "Regular GBP posts, photos and updates that keep the profile active and trusted.",
+  },
+  {
+    icon: SearchIcon,
+    title: "Near-me keyword ranking",
+    copy: "Push on hair transplant clinic near me and other high-intent local keywords.",
   },
 ];
 
@@ -63,9 +63,9 @@ export function Features() {
   return (
     <Section id="modules">
       <Reveal>
-        <SectionLabel>Product features</SectionLabel>
+        <SectionLabel>Monthly deliverables</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Everything the wall needs. Nothing a student can misuse.
+          Everything needed to rank and get leads online.
         </h2>
       </Reveal>
       <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

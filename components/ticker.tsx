@@ -1,14 +1,14 @@
 import { StarBurstIcon } from "./icons";
 
 const items = [
-  "NFC ID TAP",
-  "NO DIAL PAD",
-  "CLASSROOM CONTACTS",
-  "10 / 20 MIN TIMER",
-  "AUTO DISCONNECT",
-  "FIRE GESTURE",
-  "EMERGENCY DESKS",
-  "WALL SCREEN",
+  "JIGYA.M",
+  "MITESH PATEL MP",
+  "TRENDYBAY NZ",
+  "SMM + SEO",
+  "BUSINESS MANAGE",
+  "₹25K / MONTH",
+  "GOOGLE BUSINESS",
+  "ONLINE LEADS",
 ];
 
 export function Ticker() {

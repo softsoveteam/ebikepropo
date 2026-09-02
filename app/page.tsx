@@ -13,6 +13,7 @@ import { Ticker } from "@/components/ticker";
 import { Timeline } from "@/components/timeline";
 import { TrustStrip } from "@/components/trust";
 import { WhySoftsove } from "@/components/why";
+import { Work } from "@/components/work";
 
 export default function Home() {
   return (
@@ -25,6 +26,7 @@ export default function Home() {
         <TrustStrip />
         <Problem />
         <Innovation />
+        <Work />
         <Platform />
         <Features />
         <Architecture />

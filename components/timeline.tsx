@@ -1,44 +1,52 @@
 import { Reveal, Section, SectionLabel } from "./ui";
 
-const weeks = [
+const months = [
   {
-    week: "Week 1",
-    title: "Discovery & UI",
+    week: "Month 1",
+    title: "Foundation",
     items: [
-      "Hostel walkthrough and mount points",
-      "Classroom / room data model",
-      "Clickable kiosk screens",
-      "NFC ID mapping rules",
+      "Social + GBP access setup",
+      "Keyword & area map for Baroda",
+      "First 20 posts + stories",
+      "2 AI reels + festival plan",
+      "First 12 SEO blogs",
+      "Backlink engine starts",
     ],
   },
   {
-    week: "Week 2",
-    title: "Core screen",
+    week: "Month 2",
+    title: "Local push",
     items: [
-      "Home clock and notices",
-      "NFC tap → student contacts",
-      "10 / 20 minute call timer",
-      "No-keypad lock",
+      "Area cover pages live",
+      "GBP posting cadence locked",
+      "Near-me keyword push",
+      "Social calendar continues",
+      "12 more blogs",
+      "10K backlinks delivered",
     ],
   },
   {
-    week: "Week 3",
-    title: "Safety & office",
+    week: "Month 3",
+    title: "Authority",
     items: [
-      "Emergency desks",
-      "Four-finger fire gesture",
-      "Admin console for classes",
-      "Call and alarm logs",
+      "Service page reinforcement",
+      "Review & photo growth on GBP",
+      "Hair transplant keyword cluster",
+      "Dermatology keyword cluster",
+      "Reel + festival creatives",
+      "Ranking & lead review",
     ],
   },
   {
-    week: "Week 4",
-    title: "Pilot & launch",
+    week: "Ongoing",
+    title: "Compound",
     items: [
-      "Hardware pairing on-site",
-      "Staff training",
-      "Pilot on one block",
-      "Production rollout",
+      "Same monthly social volume",
+      "12 blogs every month",
+      "10K backlinks every month",
+      "GBP ranking maintenance",
+      "Lead tracking & optimise",
+      "Quarterly strategy refresh",
     ],
   },
 ];
@@ -47,28 +55,28 @@ export function Timeline() {
   return (
     <Section id="timeline">
       <Reveal>
-        <SectionLabel>Launch plan</SectionLabel>
+        <SectionLabel>Growth roadmap</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Four weeks to a live wall screen — then we add more blocks.
+          Month one starts shipping. Then we compound every cycle.
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          First unit is the reference. Extra floors copy the same software; only IDs and mounts
-          change.
+          Social keeps the brand visible. SEO and Maps build the long-term patient pipeline across
+          Vadodara.
         </p>
       </Reveal>
 
       <div className="mt-12 grid gap-4 lg:grid-cols-4">
-        {weeks.map((week, i) => (
-          <Reveal key={week.week} delay={i * 0.06}>
+        {months.map((month, i) => (
+          <Reveal key={month.week} delay={i * 0.06}>
             <article className="h-full overflow-hidden rounded-[28px] border border-white/8 bg-[#0b0b0f]">
               <div className="bg-violet px-5 py-4">
                 <p className="text-[11px] font-bold uppercase tracking-wider text-white/70">
-                  {week.week}
+                  {month.week}
                 </p>
-                <h3 className="text-lg font-bold text-white">{week.title}</h3>
+                <h3 className="text-lg font-bold text-white">{month.title}</h3>
               </div>
               <ul className="space-y-3 p-5 text-sm text-white/60">
-                {week.items.map((item) => (
+                {month.items.map((item) => (
                   <li key={item} className="flex gap-2">
                     <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-lilac" />
                     {item}

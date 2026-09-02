@@ -14,11 +14,11 @@ import {
 } from "./icons";
 
 const links = [
-  { href: "#problem", label: "Problem" },
-  { href: "#solution", label: "Solution" },
-  { href: "#modules", label: "Features" },
-  { href: "#demo", label: "Live screen" },
-  { href: "#timeline", label: "Timeline" },
+  { href: "#problem", label: "Challenge" },
+  { href: "#solution", label: "Clinic" },
+  { href: "#work", label: "Our work" },
+  { href: "#modules", label: "Deliverables" },
+  { href: "#demo", label: "Live plan" },
   { href: "#investment", label: "Investment" },
   { href: "#why-us", label: "Why Us" },
 ];

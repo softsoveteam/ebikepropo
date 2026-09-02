@@ -9,9 +9,9 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Hostel Digital Smart Screen | Softsove Private Limited",
+  title: "DermaGenesis Digital Growth | Softsove Private Limited",
   description:
-    "Wall-mounted hostel tablet with NFC school ID tap, classroom parent contacts, 10/20 minute auto-disconnect, no dial pad, and four-finger fire alarm. Estimated ₹1.10–1.50L + GST.",
+    "Softsove digital growth proposal for Dr. Kuldip Lakhara / DermaGenesis, Vadodara — SMM + SEO + business management at ₹25,000/month + GST. Same stack behind JIGYA.M, Mitesh Patel MP and TrendyBay NZ.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

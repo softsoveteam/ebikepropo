@@ -1,33 +1,40 @@
-import { CheckIcon, ClockIcon, NfcIcon, ShieldIcon } from "./icons";
+import { CheckIcon, MapsIcon, SeoIcon, StarIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 export function Innovation() {
   return (
     <Section id="solution">
       <Reveal>
-        <SectionLabel>How the wall screen works</SectionLabel>
+        <SectionLabel>Who we are growing</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Tap the ID. See only your people. Talk until the timer ends.
+          DermaGenesis — skin, hair and transplant care in Vadodara.
         </h2>
+        <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
+          Led by Dr. Kuldip Lakhara. Comprehensive care for skin, hair and nail conditions, with
+          expertise in advanced dermatology, dermatosurgery, lasers and aesthetic treatments. The
+          Hair Transplant Centre covers FUE, hairline and crown restoration, beard & moustache
+          transplant, PRP and medical hair-loss care — plus acne, scars, pigmentation, melasma,
+          vitiligo and nail disorders.
+        </p>
       </Reveal>
 
       <div className="mt-12 grid gap-5 lg:grid-cols-2">
         <Reveal>
           <article className="h-full rounded-[28px] border border-white/8 bg-[#0b0b0f] p-6 sm:p-8">
             <span className="inline-flex rounded-full bg-white/10 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-white">
-              Everyday use
+              Social media
             </span>
-            <h3 className="mt-4 text-2xl font-bold text-white">NFC school ID, classroom contacts</h3>
+            <h3 className="mt-4 text-2xl font-bold text-white">20 posts. Stories. AI reels.</h3>
             <p className="mt-3 text-sm leading-6 text-white/55">
-              The screen sits on the hostel wall. Idle, it shows date, time, day, and temperature.
-              A student taps the ID card on the attached NFC reader. Only that student’s parent and
-              guardian numbers — stored by classroom — appear. There is no dial pad.
+              A full monthly content engine for Instagram and Facebook — feed posts, stories,
+              festival creatives, follower boost, and two AI video reels that showcase results and
+              treatments.
             </p>
             <div className="mt-6 space-y-2">
               {[
-                "Contacts organised by classroom and room",
-                "Custom 10 or 20 minute countdown",
-                "Call disconnects automatically when time is up",
+                "20 posts + stories every month",
+                "2 AI video reels",
+                "Festival posts + follower boost-up",
               ].map((item) => (
                 <div
                   key={item}
@@ -44,19 +51,19 @@ export function Innovation() {
         <Reveal delay={0.08}>
           <article className="h-full rounded-[28px] border border-white/8 bg-[#0b0b0f] p-6 sm:p-8">
             <span className="inline-flex rounded-full bg-violet/20 px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-lilac">
-              Safety
+              SEO + Maps
             </span>
-            <h3 className="mt-4 text-2xl font-bold text-white">Emergencies without a keypad</h3>
+            <h3 className="mt-4 text-2xl font-bold text-white">Baroda blogs. Near-me ranking.</h3>
             <p className="mt-3 text-sm leading-6 text-white/55">
-              Fire, medical, police, and hostel management sit as dedicated buttons. Gestures do
-              the rest — a four-finger swipe down on the glass triggers the fire alarm so a student
-              does not have to hunt a menu in smoke or panic.
+              Twelve SEO blogs every month targeting Vadodara / Baroda and area cover pages. Google
+              Business posting and ranking on keywords like hair transplant clinic near me — plus
+              10K backlinks and social backlinks every month.
             </p>
             <div className="mt-6 grid grid-cols-3 gap-3 text-center">
               {[
-                { icon: NfcIcon, label: "NFC ID tap" },
-                { icon: ClockIcon, label: "Auto hang-up" },
-                { icon: ShieldIcon, label: "Gesture alarm" },
+                { icon: SeoIcon, label: "12 blogs / mo" },
+                { icon: MapsIcon, label: "GMB ranking" },
+                { icon: StarIcon, label: "10K links" },
               ].map((item) => (
                 <div key={item.label}>
                   <item.icon className="mx-auto h-5 w-5 text-lilac" />

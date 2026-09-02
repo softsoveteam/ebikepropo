@@ -1,29 +1,29 @@
 import {
-  DashboardIcon,
-  LockIcon,
+  MapsIcon,
   MonitorIcon,
-  NfcIcon,
-  PhoneAppIcon,
-  SocketIcon,
+  SeoIcon,
+  StarIcon,
+  TargetIcon,
+  UsersIcon,
 } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const layers = [
-  { icon: PhoneAppIcon, title: "Kiosk tablet OS", copy: "Locked wall screen, no app drawer" },
-  { icon: NfcIcon, title: "NFC reader", copy: "School ID tap → student record" },
-  { icon: MonitorIcon, title: "Admin web console", copy: "Classes, rooms, parent numbers" },
-  { icon: SocketIcon, title: "Voice / SIP layer", copy: "Timed outbound calls only" },
-  { icon: LockIcon, title: "Allow-list dialing", copy: "No keypad, no extra digits" },
-  { icon: DashboardIcon, title: "Logs & alarms", copy: "Calls, taps, fire gesture" },
+  { icon: StarIcon, title: "Social stack", copy: "IG · FB · stories · reels" },
+  { icon: SeoIcon, title: "SEO content", copy: "12 blogs + area pages" },
+  { icon: MapsIcon, title: "Google Business", copy: "Posts · Maps · near-me" },
+  { icon: TargetIcon, title: "Keyword map", copy: "Hair · skin · aesthetics" },
+  { icon: MonitorIcon, title: "Backlink engine", copy: "10K links / month" },
+  { icon: UsersIcon, title: "Lead tracking", copy: "Calls · forms · enquiries" },
 ];
 
 export function Architecture() {
   return (
     <Section id="stack">
       <Reveal>
-        <SectionLabel>Architecture</SectionLabel>
+        <SectionLabel>Growth stack</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          A wall unit that only knows approved numbers.
+          Social reach + search authority + Maps visibility.
         </h2>
       </Reveal>
       <div className="mt-12 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -38,9 +38,8 @@ export function Architecture() {
         ))}
       </div>
       <Reveal className="mt-6 rounded-3xl border border-white/8 p-6 text-sm leading-7 text-white/60">
-        Hardware (tablet, mount, NFC reader, speaker / handset) is specified with you. Softsove
-        ships the software, integrations, and office training so a new student ID can be mapped the
-        same afternoon.
+        Location focus is Vadodara / Baroda via Google Business Profile. Share the clinic&apos;s
+        Google address and listing access at kickoff so we can start posting and ranking immediately.
       </Reveal>
     </Section>
   );

@@ -1,10 +1,10 @@
 import { Reveal, Section } from "./ui";
 
 const stats = [
-  { value: "NFC", label: "School ID tap" },
-  { value: "0", label: "Dial pad keys" },
-  { value: "10–20m", label: "Auto hang-up" },
-  { value: "₹1.10–1.50L", label: "+ GST estimated" },
+  { value: "20+", label: "Posts + stories / mo" },
+  { value: "12", label: "SEO blogs / mo" },
+  { value: "10K", label: "Backlinks / mo" },
+  { value: "₹25,000", label: "/ month + GST" },
 ];
 
 export function TrustStrip() {

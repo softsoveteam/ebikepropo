@@ -14,12 +14,27 @@ export function WhySoftsove() {
       <Reveal>
         <SectionLabel>Why Softsove Private Limited</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Custom software for the wall — not a consumer tablet with a browser.
+          The same team behind JIGYA.M, an MP brand, and a NZ favourite.
         </h2>
         <p className="mt-4 max-w-2xl text-[15px] leading-7 text-white/60">
-          From innovation to implementation, we drive the future of AI solutions. Softsove is an
-          Anand-based product studio (incorporated 3 November 2021) led by Managing Director
-          Dhruvik Patel.
+          Softsove ranks and brand-manages India&apos;s top couture jewelry brand{" "}
+          <a href="https://jigyam.com/" target="_blank" rel="noreferrer" className="text-lilac hover:text-white">
+            JIGYA.M
+          </a>
+          , manages digital for Anand MP{" "}
+          <a href="http://miteshpatel.in/" target="_blank" rel="noreferrer" className="text-lilac hover:text-white">
+            Shri Mitesh Patel
+          </a>
+          , and grows{" "}
+          <a
+            href="https://www.instagram.com/trendybaynz/?hl=en"
+            target="_blank"
+            rel="noreferrer"
+            className="text-lilac hover:text-white"
+          >
+            TrendyBay NZ
+          </a>{" "}
+          in New Zealand. DermaGenesis gets that same monthly SMM + SEO + business manage stack.
         </p>
       </Reveal>
 

@@ -2,14 +2,14 @@ import { ArrowRightIcon, CheckIcon, HandshakeIcon, TargetIcon } from "./icons";
 import { Reveal, Section, SectionLabel } from "./ui";
 
 const steps = [
-  { n: "01", title: "Idle home", copy: "Date, time, day, temperature on the wall." },
-  { n: "02", title: "Tap ID", copy: "NFC reads the school card." },
-  { n: "03", title: "See contacts", copy: "Only that classroom record appears." },
-  { n: "04", title: "Call home", copy: "10 or 20 minute timer starts." },
-  { n: "05", title: "Auto end", copy: "Time runs out — the line drops." },
+  { n: "01", title: "Audit & setup", copy: "Social, website, GBP and keywords." },
+  { n: "02", title: "Publish monthly", copy: "20 posts, stories, 2 AI reels, festivals." },
+  { n: "03", title: "Rank Baroda", copy: "12 blogs + area cover pages." },
+  { n: "04", title: "Win Maps", copy: "GBP posts + near-me keywords." },
+  { n: "05", title: "Get leads", copy: "Track enquiries and keep pushing." },
 ];
 
-const promise = ["Tap", "Allow-list", "Timer", "Alarm"];
+const promise = ["Post", "Rank", "Maps", "Leads"];
 
 export function Journeys() {
   return (
@@ -17,7 +17,7 @@ export function Journeys() {
       <Reveal>
         <SectionLabel>How it works</SectionLabel>
         <h2 className="max-w-3xl text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-          Five steps for a student. Zero chance to dial a friend.
+          A monthly loop that turns search into appointments.
         </h2>
       </Reveal>
 
@@ -40,15 +40,15 @@ export function Journeys() {
         <div>
           <div className="flex items-center gap-2 text-lilac">
             <TargetIcon className="h-5 w-5" />
-            <p className="text-sm font-semibold uppercase tracking-wider">Our vision</p>
+            <p className="text-sm font-semibold uppercase tracking-wider">Our commitment</p>
           </div>
           <p className="mt-3 text-xl font-bold text-white">
-            Every hostel corridor gets a safe line home — and a silent path to fire, medical, and
-            the warden.
+            We work to rank DermaGenesis on the keywords that matter and bring online leads to the
+            clinic — social, SEO and Google Business running as one system.
           </p>
           <p className="mt-3 text-sm leading-6 text-white/50">
-            Gestures are dedicated. Four fingers down is fire. That is faster than a menu when the
-            room is dark or crowded.
+            Monthly reporting shows posts shipped, blogs published, backlinks built, GBP activity
+            and ranking movement.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-3">
@@ -64,7 +64,7 @@ export function Journeys() {
         </div>
         <div className="lg:col-span-2 flex items-center gap-2 text-sm text-white/45">
           <HandshakeIcon className="h-4 w-4 text-lilac" />
-          Unique selling point: a shared wall phone that cannot call an unapproved number.
+          Prepared for Dr. Kuldip Lakhara · DermaGenesis Skin Clinic & Hair Transplant Centre
         </div>
       </Reveal>
     </Section>
